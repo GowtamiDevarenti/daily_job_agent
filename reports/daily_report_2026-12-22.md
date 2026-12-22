@@ -7,19 +7,19 @@
 No direct email applications sent today.
 
 ## 2. Recommended Manual Applications & Pre-drafted Cover Letters
-### Junior fullstackutvecklare med .NET-fokus – konsult (fordonsbranschen) at Logikfabriken AB
-- **Match Score**: 85%
-- **Apply URL**: https://jobs.logikfabriken.se/jobs/8913066-junior-fullstackutvecklare-med-net-fokus-konsult-fordonsbranschen/applications/new?promotion=2357903-arbetsformedlingen
-- **Summary**: Opportunity for Junior fullstackutvecklare med .NET-fokus – konsult (fordonsbranschen) at Logikfabriken AB in Göteborg. Fits Python/AI student profile.
+### Backend Developer – ITS Distribution & Investments | SEB, Solna at Skandinaviska Enskilda Banken AB
+- **Match Score**: 95%
+- **Apply URL**: https://hire.eu.lever.co/jobs/internal/797f626e-8b73-4f3d-be6a-a9b5fb8f9cfb
+- **Summary**: Opportunity for Backend Developer – ITS Distribution & Investments | SEB, Solna at Skandinaviska Enskilda Banken AB in Solna. Fits Python/AI student profile.
 
 ```text
-Dear Hiring Team at Logikfabriken AB,
+Dear Hiring Team at Skandinaviska Enskilda Banken AB,
 
-I am writing to express my enthusiastic interest in the Junior fullstackutvecklare med .NET-fokus – konsult (fordonsbranschen) position. As a dedicated student in the Python AI/ML Developer program at Lexicon IT-Proffs in Stockholm, combined with an MBA in Finance and proven business leadership experience, I am eager to contribute to your team.
+I am writing to express my enthusiastic interest in the Backend Developer – ITS Distribution & Investments | SEB, Solna position. As a dedicated student in the Python AI/ML Developer program at Lexicon IT-Proffs in Stockholm, combined with an MBA in Finance and proven business leadership experience, I am eager to contribute to your team.
 
 My background includes leading a team of 40 in real-estate sales and business development, where I developed strong problem-solving and communication skills. Currently, I am expanding my technical capabilities in Python, SQL, Git, and Machine Learning. I am based in Göteborg and hold full right to work in Sweden (EU/EEA).
 
-I am available for LIA internship and junior developer opportunities, and I am confident that my unique combination of business acumen and technical skills will bring immediate value to Logikfabriken AB.
+I am available for LIA internship and junior developer opportunities, and I am confident that my unique combination of business acumen and technical skills will bring immediate value to Skandinaviska Enskilda Banken AB.
 
 Thank you for your time and consideration.
 
